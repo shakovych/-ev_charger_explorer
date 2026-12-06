@@ -1,47 +1,157 @@
+<% if params[:search].present? %>
+
+  <div class="alert alert-info">
+
+    Search Results For:
+
+    <strong>
+      <%= params[:search] %>
+    </strong>
+
+  </div>
+
+<% end %>
+
+<div class="card mb-4">
+
+  <div class="card-body">
+
+    <h4>
+      Search Stations
+    </h4>
+
+    <%= form_with url: stations_path,
+                  method: :get,
+                  local: true do %>
+
+      <div class="row">
+
+        <div class="col-md-4">
+
+          <%= text_field_tag(
+                :search,
+                params[:search],
+                class: "form-control",
+                placeholder: "Search stations..."
+              ) %>
+
+        </div>
+
+        <div class="col-md-3">
+
+          <%= select_tag(
+                :province,
+
+                options_for_select(
+                  @provinces,
+                  params[:province]
+                ),
+
+                include_blank: "All Provinces",
+
+                class: "form-select"
+              ) %>
+
+        </div>
+
+        <div class="col-md-3">
+
+          <%= select_tag(
+                :network_id,
+
+                options_from_collection_for_select(
+                  @networks,
+                  :id,
+                  :name,
+                  params[:network_id]
+                ),
+
+                include_blank: "All Networks",
+
+                class: "form-select"
+              ) %>
+
+        </div>
+
+        <div class="col-md-2">
+
+          <%= submit_tag(
+                "Search",
+                class: "btn btn-success w-100"
+              ) %>
+
+        </div>
+
+        <div class="col-md-12 mt-3">
+
+          <%= link_to(
+                "Reset Filters",
+                stations_path,
+                class: "btn btn-secondary"
+              ) %>
+
+        </div>
+
+      </div>
+
+    <% end %>
+
+  </div>
+
+</div>
+
 <h1 class="mb-4">
   EV Charging Stations
 </h1>
 
+<p class="text-muted">
+  Found
+  <strong>
+    <%= @stations.total_count %>
+  </strong>
+  station(s)
+</p>
+
 <div class="row">
 
-<% @stations.each do |station| %>
+  <% @stations.each do |station| %>
 
-  <div class="col-md-6">
+    <div class="col-md-6">
 
-    <div class="card mb-3 shadow-sm">
+      <div class="card mb-3 shadow-sm">
 
-      <div class="card-body">
+        <div class="card-body">
 
-        <h5>
-          <%= station.name %>
-        </h5>
+          <h5>
+            <%= station.name %>
+          </h5>
 
-        <p>
-          <strong>City:</strong>
-          <%= station.city %>
-        </p>
+          <p>
+            <strong>City:</strong>
+            <%= station.city %>
+          </p>
 
-        <p>
-          <strong>Province:</strong>
-          <%= station.province %>
-        </p>
+          <p>
+            <strong>Province:</strong>
+            <%= station.province %>
+          </p>
 
-        <p>
-          <strong>Network:</strong>
-          <%= station.network.name %>
-        </p>
+          <p>
+            <strong>Network:</strong>
+            <%= station.network.name %>
+          </p>
 
-        <%= link_to "View Station",
-            station_path(station),
-            class: "btn btn-success" %>
+          <%= link_to "View Station",
+              station_path(station),
+              class: "btn btn-success" %>
+
+        </div>
 
       </div>
 
     </div>
 
-  </div>
-
-<% end %>
+  <% end %>
 
 </div>
 
