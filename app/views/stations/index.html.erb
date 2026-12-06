@@ -1,0 +1,50 @@
+<h1 class="mb-4">
+  EV Charging Stations
+</h1>
+
+<div class="row">
+
+<% @stations.each do |station| %>
+
+  <div class="col-md-6">
+
+    <div class="card mb-3 shadow-sm">
+
+      <div class="card-body">
+
+        <h5>
+          <%= station.name %>
+        </h5>
+
+        <p>
+          <strong>City:</strong>
+          <%= station.city %>
+        </p>
+
+        <p>
+          <strong>Province:</strong>
+          <%= station.province %>
+        </p>
+
+        <p>
+          <strong>Network:</strong>
+          <%= station.network.name %>
+        </p>
+
+        <%= link_to "View Station",
+            station_path(station),
+            class: "btn btn-success" %>
+
+      </div>
+
+    </div>
+
+  </div>
+
+<% end %>
+
+</div>
+
+<div class="mt-4">
+  <%= paginate @stations %>
+</div>

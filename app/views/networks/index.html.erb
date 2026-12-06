@@ -1,0 +1,44 @@
+<h1 class="mb-4">
+  Charging Networks
+</h1>
+
+<div class="row">
+
+<% @networks.each do |network| %>
+
+  <div class="col-md-6">
+
+    <div class="card mb-3 shadow-sm">
+
+      <div class="card-body">
+
+        <h4>
+          <%= network.name %>
+        </h4>
+
+        <p>
+          <%= network.website %>
+        </p>
+
+        <p>
+          Stations:
+          <%= network.stations.count %>
+        </p>
+
+        <%= link_to "View Network",
+            network_path(network),
+            class: "btn btn-primary" %>
+
+      </div>
+
+    </div>
+
+  </div>
+
+<% end %>
+
+</div>
+
+<div class="mt-4">
+  <%= paginate @networks %>
+</div>
