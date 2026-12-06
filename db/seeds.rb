@@ -123,7 +123,7 @@ puts "#{base_stations.count} base stations loaded."
 
 puts "Creating Stations..."
 
-150.times do
+200.times do
 
   source = base_stations.sample
 
@@ -134,29 +134,27 @@ puts "Creating Stations..."
 
   station = Station.create!(
 
-    name:
-      "#{source["name"]} #{Faker::Alphanumeric.alpha(number: 4).upcase}",
+  name:
+    "#{source["name"]} #{Faker::Alphanumeric.alpha(number: 4).upcase}",
 
-    address:
-      Faker::Address.street_address,
+  address:
+    source["address"],
 
-    city:
-      source["city"],
+  city:
+    source["city"],
 
-    province:
-      source["province"],
+  province:
+    source["province"],
 
-    latitude:
-      source["latitude"].to_f +
-      rand(-0.05..0.05),
+  latitude:
+    source["latitude"],
 
-    longitude:
-      source["longitude"].to_f +
-      rand(-0.05..0.05),
+  longitude:
+    source["longitude"],
 
-    network:
-      network
-  )
+  network:
+    network
+)
 
   ChargerType
     .order("RANDOM()")
