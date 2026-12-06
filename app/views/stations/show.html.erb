@@ -1,6 +1,6 @@
 <div class="row">
 
-  <div class="col-md-12">
+  <div class="col-lg-8">
 
     <div class="card shadow-sm mb-4">
 
@@ -26,6 +26,25 @@
         </p>
 
         <p>
+          <strong>Latitude:</strong>
+          <%= @station.latitude %>
+        </p>
+
+        <p>
+          <strong>Longitude:</strong>
+          <%= @station.longitude %>
+        </p>
+
+        <p>
+          <%= link_to(
+                "View On OpenStreetMap",
+                "https://www.openstreetmap.org/?mlat=#{@station.latitude}&mlon=#{@station.longitude}#map=14/#{@station.latitude}/#{@station.longitude}",
+                target: "_blank",
+                class: "btn btn-primary"
+              ) %>
+        </p>
+
+        <p>
           <strong>Network:</strong>
 
           <%= link_to @station.network.name,
@@ -40,47 +59,15 @@
 
       <div class="card-body">
 
-        <h3>Charger Types</h3>
+        <h3>Location Map</h3>
 
-        <ul>
-
-          <% @station.charger_types.each do |charger_type| %>
-
-            <li>
-
-  <%= link_to charger_type.name,
-        charger_type_path(charger_type) %>
-
-</li>
-
-          <% end %>
-
-        </ul>
-
-      </div>
-
-    </div>
-
-    <div class="card mb-4">
-
-      <div class="card-body">
-
-        <h3>Amenities</h3>
-
-        <ul>
-
-          <% @station.amenities.each do |amenity| %>
-
-            <li>
-
-  <%= link_to amenity.name,
-        amenity_path(amenity) %>
-
-</li>
-
-          <% end %>
-
-        </ul>
+        <iframe
+          width="100%"
+          height="450"
+          frameborder="0"
+          scrolling="no"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=<%= @station.longitude.to_f - 0.02 %>%2C<%= @station.latitude.to_f - 0.02 %>%2C<%= @station.longitude.to_f + 0.02 %>%2C<%= @station.latitude.to_f + 0.02 %>&layer=mapnik&marker=<%= @station.latitude %>%2C<%= @station.longitude %>">
+        </iframe>
 
       </div>
 
@@ -121,7 +108,62 @@
 
   </div>
 
+  <div class="col-lg-4">
+
+    <div class="card mb-4">
+
+      <div class="card-body">
+
+        <h3>Charger Types</h3>
+
+        <ul>
+
+          <% @station.charger_types.each do |charger_type| %>
+
+            <li>
+
+              <%= link_to charger_type.name,
+                    charger_type_path(charger_type) %>
+
+            </li>
+
+          <% end %>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="card mb-4">
+
+      <div class="card-body">
+
+        <h3>Amenities</h3>
+
+        <ul>
+
+          <% @station.amenities.each do |amenity| %>
+
+            <li>
+
+              <%= link_to amenity.name,
+                    amenity_path(amenity) %>
+
+            </li>
+
+          <% end %>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
 </div>
+
 <%= link_to "Back to Stations",
       stations_path,
       class: "btn btn-secondary" %>
