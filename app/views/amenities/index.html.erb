@@ -1,0 +1,34 @@
+<h1>Amenities</h1>
+
+<div class="row">
+
+  <% @amenities.each do |amenity| %>
+
+    <div class="col-md-6">
+
+      <div class="card mb-3">
+
+        <div class="card-body">
+
+          <h4>
+            <%= amenity.name %>
+          </h4>
+
+          <p>
+            Stations:
+            <%= amenity.stations.count %>
+          </p>
+
+          <%= link_to "View",
+                amenity_path(amenity),
+                class: "btn btn-primary" %>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  <% end %>
+
+</div>

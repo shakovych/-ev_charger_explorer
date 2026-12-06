@@ -1,0 +1,45 @@
+<div class="card mb-4">
+
+  <div class="card-body">
+
+    <h1>
+      <%= @charger_type.name %>
+    </h1>
+
+    <p>
+      Level:
+      <%= @charger_type.level %>
+    </p>
+
+  </div>
+
+</div>
+
+<div class="card">
+
+  <div class="card-body">
+
+    <h3>Stations Using This Charger Type</h3>
+
+    <ul>
+
+      <% @charger_type.stations.order(:name).each do |station| %>
+
+        <li>
+          <%= link_to station.name,
+                station_path(station) %>
+        </li>
+
+      <% end %>
+
+    </ul>
+
+  </div>
+
+</div>
+
+<br>
+
+<%= link_to "Back to Charger Types",
+      charger_types_path,
+      class: "btn btn-secondary" %>

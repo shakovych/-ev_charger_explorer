@@ -47,8 +47,11 @@
           <% @station.charger_types.each do |charger_type| %>
 
             <li>
-              <%= charger_type.name %>
-            </li>
+
+  <%= link_to charger_type.name,
+        charger_type_path(charger_type) %>
+
+</li>
 
           <% end %>
 
@@ -69,8 +72,11 @@
           <% @station.amenities.each do |amenity| %>
 
             <li>
-              <%= amenity.name %>
-            </li>
+
+  <%= link_to amenity.name,
+        amenity_path(amenity) %>
+
+</li>
 
           <% end %>
 

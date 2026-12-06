@@ -1,0 +1,39 @@
+<h1>Charger Types</h1>
+
+<div class="row">
+
+  <% @charger_types.each do |charger_type| %>
+
+    <div class="col-md-6">
+
+      <div class="card mb-3 shadow-sm">
+
+        <div class="card-body">
+
+          <h4>
+            <%= charger_type.name %>
+          </h4>
+
+          <p>
+            Level:
+            <%= charger_type.level %>
+          </p>
+
+          <p>
+            Stations:
+            <%= charger_type.stations.count %>
+          </p>
+
+          <%= link_to "View",
+                charger_type_path(charger_type),
+                class: "btn btn-success" %>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  <% end %>
+
+</div>
