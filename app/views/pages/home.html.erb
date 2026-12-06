@@ -2,20 +2,78 @@
 
   <div class="col-md-12">
 
-    <div class="card">
+    <div class="card shadow-sm">
 
-      <div class="card-body">
+      <div class="card-body text-center">
 
-        <h1>Canadian EV Charging Station Explorer</h1>
+        <h1>
+          Canadian EV Charger Explorer
+        </h1>
 
-        <p>
-          Welcome to the Rails Intro Project.
+        <p class="lead">
+          Explore charging stations
+          across Canada.
         </p>
 
-        <p>
-          Data sources and explorer functionality
-          will be added in future phases.
-        </p>
+        <hr>
+
+        <div class="row">
+
+          <div class="col-md-4">
+
+            <div class="card">
+
+              <div class="card-body">
+
+                <h3>
+                  <%= Station.count %>
+                </h3>
+
+                <p>Stations</p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <div class="card">
+
+              <div class="card-body">
+
+                <h3>
+                  <%= Network.count %>
+                </h3>
+
+                <p>Networks</p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <div class="card">
+
+              <div class="card-body">
+
+                <h3>
+                  <%= Review.count %>
+                </h3>
+
+                <p>Reviews</p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
 
       </div>
 

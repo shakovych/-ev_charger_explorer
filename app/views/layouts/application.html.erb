@@ -1,34 +1,82 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>EV Charger Explorer</title>
+<head>
+  <title>EV Charger Explorer</title>
 
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport"
+        content="width=device-width,initial-scale=1">
 
-    <%= csrf_meta_tags %>
-    <%= csp_meta_tag %>
+  <%= csrf_meta_tags %>
+  <%= csp_meta_tag %>
 
-    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
-    <%= javascript_importmap_tags %>
-  </head>
+  <%= stylesheet_link_tag "application",
+      "data-turbo-track": "reload" %>
 
-  <body>
+  <%= javascript_importmap_tags %>
+</head>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
-      <div class="container">
+<body>
 
-        <a class="navbar-brand" href="/">
-          EV Charger Explorer
-        </a>
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
 
-      </div>
-    </nav>
+  <div class="container">
 
-    <div class="container mt-4">
+    <%= link_to "EV Charger Explorer",
+        root_path,
+        class: "navbar-brand" %>
 
-      <%= yield %>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+
+      <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+    <div class="collapse navbar-collapse"
+         id="navbarNav">
+
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <%= link_to "Home",
+              root_path,
+              class: "nav-link" %>
+        </li>
+
+        <li class="nav-item">
+          <%= link_to "About",
+              about_path,
+              class: "nav-link" %>
+        </li>
+
+        <li class="nav-item">
+          <%= link_to "Stations",
+              "#",
+              class: "nav-link" %>
+        </li>
+
+        <li class="nav-item">
+          <%= link_to "Networks",
+              "#",
+              class: "nav-link" %>
+        </li>
+
+      </ul>
 
     </div>
 
-  </body>
+  </div>
+
+</nav>
+
+<div class="container mt-4">
+
+  <%= yield %>
+
+</div>
+
+</body>
 </html>
