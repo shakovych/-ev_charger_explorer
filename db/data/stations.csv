@@ -1,0 +1,43 @@
+name,address,city,province,latitude,longitude,network
+Tesla Winnipeg Downtown,123 Main Street,Winnipeg,MB,49.8951,-97.1384,Tesla
+Tesla Polo Park,1485 Portage Avenue,Winnipeg,MB,49.8820,-97.1967,Tesla
+ChargePoint East,500 Regent Avenue,Winnipeg,MB,49.8955,-97.0627,ChargePoint
+FLO Brandon,1000 18th Street,Brandon,MB,49.8485,-99.9501,FLO
+Electrify Canada Calgary,200 Centre Street,Calgary,AB,51.0447,-114.0719,Electrify Canada
+Tesla Edmonton South,5015 Gateway Blvd,Edmonton,AB,53.4769,-113.4938,Tesla
+ChargePoint Vancouver,700 Granville Street,Vancouver,BC,49.2827,-123.1207,ChargePoint
+FLO Regina,2100 Albert Street,Regina,SK,50.4452,-104.6189,FLO
+Tesla Saskatoon,500 Circle Drive,Saskatoon,SK,52.1332,-106.6700,Tesla
+Electrify Canada Toronto,25 King Street,Toronto,ON,43.6532,-79.3832,Electrify Canada
+Tesla Winnipeg South,1580 Kenaston Blvd,Winnipeg,MB,49.8267,-97.1815,Tesla
+Tesla Winnipeg North,1600 McPhillips Street,Winnipeg,MB,49.9465,-97.1588,Tesla
+ChargePoint St Vital,1225 St Marys Road,Winnipeg,MB,49.8358,-97.1162,ChargePoint
+FLO Osborne Village,150 Osborne Street,Winnipeg,MB,49.8782,-97.1438,FLO
+Electrify Canada Winnipeg West,3665 Portage Avenue,Winnipeg,MB,49.8812,-97.2725,Electrify Canada
+ChargePoint Brandon Keystone,1175 18th Street,Brandon,MB,49.8364,-99.9512,ChargePoint
+Tesla Portage la Prairie,2401 Saskatchewan Ave W,Portage la Prairie,MB,49.9728,-98.3264,Tesla
+FLO Steinbach,15 Brandt Street,Steinbach,MB,49.5258,-96.6839,FLO
+ChargePoint Winkler,355 Main Street,Winkler,MB,49.1797,-97.9395,ChargePoint
+Tesla Banff,224 Banff Avenue,Banff,AB,51.1784,-115.5708,Tesla
+FLO Calgary Chinook,6455 Macleod Trail,Calgary,AB,50.9968,-114.0736,FLO
+ChargePoint Calgary Airport,2000 Airport Road NE,Calgary,AB,51.1314,-114.0106,ChargePoint
+Electrify Canada Edmonton West,8882 170 Street,Edmonton,AB,53.5228,-113.6175,Electrify Canada
+FLO Red Deer,5250 22 Street,Red Deer,AB,52.2681,-113.8112,FLO
+Tesla Lethbridge,2000 Mayor Magrath Dr S,Lethbridge,AB,49.6836,-112.8012,Tesla
+Tesla Kelowna,2271 Harvey Avenue,Kelowna,BC,49.8801,-119.4436,Tesla
+Electrify Canada Victoria,3150 Tillicum Road,Victoria,BC,48.4578,-123.3814,Electrify Canada
+FLO Burnaby Metrotown,4700 Kingsway,Burnaby,BC,49.2276,-123.0076,FLO
+ChargePoint Kamloops,944 Columbia Street W,Kamloops,BC,50.6695,-120.3638,ChargePoint
+Tesla Prince George,1600 Central Street,Prince George,BC,53.9169,-122.7497,Tesla
+ChargePoint Moose Jaw,1235 Main Street N,Moose Jaw,SK,50.4045,-105.5344,ChargePoint
+FLO Swift Current,1900 North Service Rd W,Swift Current,SK,50.2962,-107.8264,FLO
+Tesla Thunder Bay,1070 Memorial Avenue,Thunder Bay,ON,48.4046,-89.2547,Tesla
+ChargePoint Ottawa Rideau,50 Rideau Street,Ottawa,ON,45.4258,-75.6915,ChargePoint
+FLO Mississauga Square One,100 City Centre Drive,Mississauga,ON,43.5933,-79.6425,FLO
+Electrify Canada Kitchener,2960 King Street E,Kitchener,ON,43.4237,-80.4381,Electrify Canada
+Tesla Sudbury,1301 Marcus Drive,Sudbury,ON,46.4624,-80.9856,Tesla
+FLO Montreal Downtown,700 Rue Sainte-Catherine O,Montreal,QC,45.5017,-73.5703,FLO
+ChargePoint Quebec City,540 Boulevard Laurier,Quebec City,QC,46.7695,-71.2816,ChargePoint
+Tesla Sherbrooke,3050 Boulevard de Portland,Sherbrooke,QC,45.4010,-71.9365,Tesla
+FLO Moncton,477 Paul Street,Dieppe,NB,46.0987,-64.7462,FLO
+ChargePoint Halifax,1980 Robie Street,Halifax,NS,44.6476,-63.5917,ChargePoint
