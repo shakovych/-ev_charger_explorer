@@ -9,7 +9,9 @@ class NetworksController < ApplicationController
   end
 
   def show
-    @network = Network.find(params[:id])
+  @network =
+    Network.includes(:stations)
+           .find(params[:id])
   end
 
 end

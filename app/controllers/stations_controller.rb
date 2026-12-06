@@ -10,7 +10,12 @@ class StationsController < ApplicationController
   end
 
   def show
-    @station = Station.find(params[:id])
-  end
+  @station = Station.includes(
+    :network,
+    :charger_types,
+    :amenities,
+    :reviews
+  ).find(params[:id])
+end
 
 end

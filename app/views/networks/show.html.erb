@@ -1,2 +1,61 @@
-<h1>Networks#show</h1>
-<p>Find me in app/views/networks/show.html.erb</p>
+<div class="card shadow-sm mb-4">
+
+  <div class="card-body">
+
+    <h1>
+      <%= @network.name %>
+    </h1>
+
+    <hr>
+
+    <p>
+
+      <strong>Website:</strong>
+
+      <%= @network.website %>
+
+    </p>
+
+    <p>
+
+      <strong>Total Stations:</strong>
+
+      <%= @network.stations.count %>
+
+    </p>
+
+  </div>
+
+</div>
+<div class="card">
+
+  <div class="card-body">
+
+    <h3>
+      Stations
+    </h3>
+
+    <ul>
+
+      <% @network.stations.order(:name).each do |station| %>
+
+        <li>
+
+          <%= link_to station.name,
+                station_path(station) %>
+
+          -
+          <%= station.city %>
+
+        </li>
+
+      <% end %>
+
+    </ul>
+
+  </div>
+
+</div>
+<%= link_to "Back to Networks",
+      networks_path,
+      class: "btn btn-secondary" %>

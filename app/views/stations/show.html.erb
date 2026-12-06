@@ -1,2 +1,121 @@
-<h1>Stations#show</h1>
-<p>Find me in app/views/stations/show.html.erb</p>
+<div class="row">
+
+  <div class="col-md-12">
+
+    <div class="card shadow-sm mb-4">
+
+      <div class="card-body">
+
+        <h1><%= @station.name %></h1>
+
+        <hr>
+
+        <p>
+          <strong>Address:</strong>
+          <%= @station.address %>
+        </p>
+
+        <p>
+          <strong>City:</strong>
+          <%= @station.city %>
+        </p>
+
+        <p>
+          <strong>Province:</strong>
+          <%= @station.province %>
+        </p>
+
+        <p>
+          <strong>Network:</strong>
+
+          <%= link_to @station.network.name,
+                network_path(@station.network) %>
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="card mb-4">
+
+      <div class="card-body">
+
+        <h3>Charger Types</h3>
+
+        <ul>
+
+          <% @station.charger_types.each do |charger_type| %>
+
+            <li>
+              <%= charger_type.name %>
+            </li>
+
+          <% end %>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="card mb-4">
+
+      <div class="card-body">
+
+        <h3>Amenities</h3>
+
+        <ul>
+
+          <% @station.amenities.each do |amenity| %>
+
+            <li>
+              <%= amenity.name %>
+            </li>
+
+          <% end %>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="card mb-4">
+
+      <div class="card-body">
+
+        <h3>Reviews</h3>
+
+        <% @station.reviews.each do |review| %>
+
+          <div class="border rounded p-3 mb-3">
+
+            <h5>
+              <%= review.title %>
+            </h5>
+
+            <p>
+              Rating:
+              <strong>
+                <%= review.rating %>/5
+              </strong>
+            </p>
+
+            <p>
+              <%= review.body %>
+            </p>
+
+          </div>
+
+        <% end %>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+<%= link_to "Back to Stations",
+      stations_path,
+      class: "btn btn-secondary" %>
