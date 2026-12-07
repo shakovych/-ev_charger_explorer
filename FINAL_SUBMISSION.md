@@ -5,6 +5,7 @@
 
 **Course:** Intro to Rails
 
+**Instructor:** Mr. Arthur Wheeler
 
 ## Project Overview
 
