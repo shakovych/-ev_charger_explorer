@@ -31,13 +31,13 @@ puts "Database cleaned."
 puts "Creating Networks..."
 
 networks = [
-  ["Tesla", "https://tesla.com"],
-  ["ChargePoint", "https://chargepoint.com"],
-  ["FLO", "https://flo.com"],
-  ["Electrify Canada", "https://electrify-canada.ca"],
-  ["Shell Recharge", "https://shellrecharge.com"],
-  ["Blink Charging", "https://blinkcharging.com"],
-  ["EV Connect", "https://evconnect.com"]
+  [ "Tesla", "https://tesla.com" ],
+  [ "ChargePoint", "https://chargepoint.com" ],
+  [ "FLO", "https://flo.com" ],
+  [ "Electrify Canada", "https://electrify-canada.ca" ],
+  [ "Shell Recharge", "https://shellrecharge.com" ],
+  [ "Blink Charging", "https://blinkcharging.com" ],
+  [ "EV Connect", "https://evconnect.com" ]
 ]
 
 networks.each do |name, website|
@@ -56,17 +56,15 @@ puts "#{Network.count} networks created."
 puts "Creating Charger Types..."
 
 [
-  ["Level 1", "Slow"],
-  ["Level 2", "Medium"],
-  ["DC Fast", "Fast"],
-  ["Tesla Supercharger", "Very Fast"]
+  [ "Level 1", "Slow" ],
+  [ "Level 2", "Medium" ],
+  [ "DC Fast", "Fast" ],
+  [ "Tesla Supercharger", "Very Fast" ]
 ].each do |name, level|
-
   ChargerType.create!(
     name: name,
     level: level
   )
-
 end
 
 puts "#{ChargerType.count} charger types created."
@@ -87,9 +85,7 @@ puts "Creating Amenities..."
   "Park",
   "Gas Station"
 ].each do |name|
-
   Amenity.create!(name: name)
-
 end
 
 puts "#{Amenity.count} amenities created."
@@ -110,9 +106,7 @@ csv_path = Rails.root.join(
 base_stations = []
 
 CSV.foreach(csv_path, headers: true) do |row|
-
   base_stations << row.to_h
-
 end
 
 puts "#{base_stations.count} base stations loaded."
@@ -124,7 +118,6 @@ puts "#{base_stations.count} base stations loaded."
 puts "Creating Stations..."
 
 200.times do
-
   source = base_stations.sample
 
   network =
@@ -160,24 +153,20 @@ puts "Creating Stations..."
     .order("RANDOM()")
     .limit(rand(1..3))
     .each do |charger_type|
-
     StationChargerType.create!(
       station: station,
       charger_type: charger_type
     )
-
   end
 
   Amenity
     .order("RANDOM()")
     .limit(rand(2..5))
     .each do |amenity|
-
     StationAmenity.create!(
       station: station,
       amenity: amenity
     )
-
   end
 end
 
@@ -191,9 +180,7 @@ puts "#{Station.count} stations created."
 puts "Creating Reviews..."
 
 Station.find_each do |station|
-
   rand(3..8).times do
-
     Review.create!(
 
       station: station,
@@ -209,9 +196,7 @@ Station.find_each do |station|
       rating:
         rand(1..5)
     )
-
   end
-
 end
 
 puts "#{Review.count} reviews created."

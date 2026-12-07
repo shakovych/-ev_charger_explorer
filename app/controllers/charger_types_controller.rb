@@ -1,5 +1,4 @@
 class ChargerTypesController < ApplicationController
-
   def index
     @charger_types =
       ChargerType
@@ -11,5 +10,4 @@ class ChargerTypesController < ApplicationController
       ChargerType.includes(:stations)
                  .find(params[:id])
   end
-
 end

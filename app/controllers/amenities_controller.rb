@@ -1,5 +1,4 @@
 class AmenitiesController < ApplicationController
-
   def index
     @amenities =
       Amenity.order(:name)
@@ -10,5 +9,4 @@ class AmenitiesController < ApplicationController
       Amenity.includes(:stations)
              .find(params[:id])
   end
-
 end

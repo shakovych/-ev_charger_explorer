@@ -1,7 +1,5 @@
 class StationsController < ApplicationController
-
   def index
-
   @stations =
     Station.includes(:network)
 
@@ -65,7 +63,6 @@ class StationsController < ApplicationController
 
   @networks =
     Network.order(:name)
-
 end
 
   def show
@@ -76,5 +73,4 @@ end
     :reviews
   ).find(params[:id])
 end
-
 end

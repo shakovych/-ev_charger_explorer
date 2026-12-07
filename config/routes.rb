@@ -3,11 +3,11 @@ Rails.application.routes.draw do
 
   get "about", to: "pages#about"
 
-  resources :stations, only: [:index, :show]
+  resources :stations, only: [ :index, :show ]
 
-  resources :networks, only: [:index, :show]
+  resources :networks, only: [ :index, :show ]
 
-  resources :charger_types, only: [:index, :show]
+  resources :charger_types, only: [ :index, :show ]
 
-  resources :amenities, only: [:index, :show]
+  resources :amenities, only: [ :index, :show ]
 end

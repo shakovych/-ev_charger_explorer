@@ -1,5 +1,4 @@
 class NetworksController < ApplicationController
-
   def index
     @networks =
       Network
@@ -13,5 +12,4 @@ class NetworksController < ApplicationController
     Network.includes(:stations)
            .find(params[:id])
   end
-
 end
