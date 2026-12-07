@@ -1,80 +1,98 @@
-# EV Charger Explorer Demo Checklist
+# Rails Intro Project Final Feature Checklist
 
-## Navigation
+## 1 - Gathering and Storing Data
 
-[ ] Home Page
+1.1 Describe Datasets
 
-[ ] About Page
+1.2 Database ERD
 
-[ ] Stations Index
+1.3 Multiple ActiveRecord Models
 
-[ ] Networks Index
+1.4 Model Associations
 
-[ ] Charger Types Index
+1.5 Multiple Associations Including Many-to-Many Relationships
 
-[ ] Amenities Index
+1.6 Validations
 
----
-
-## Data Navigation
-
-[ ] Station Show Page
-
-[ ] Network Show Page
-
-[ ] Charger Type Show Page
-
-[ ] Amenity Show Page
+1.7 Multiple Data Sources
 
 ---
 
-## Associations
+## 2 - Website Navigation
 
-[ ] Network -> Stations
+2.1 About Page
 
-[ ] Station -> Network
-
-[ ] Station -> Reviews
-
-[ ] Station -> Charger Types
-
-[ ] Station -> Amenities
+2.2 Navigation Menu
 
 ---
 
-## Searching
+## 3 - Data Navigation
 
-[ ] Keyword Search
+3.1 Collection Navigation
 
-[ ] Province Filter
+3.2 Member Pages
 
-[ ] Network Filter
+3.3 Multi-Model Data on Member Pages
 
-[ ] Combined Search
+3.4 Hierarchical Navigation
 
----
+3.5 Pagination
 
-## Pagination
-
-[ ] Stations Pagination
-
-[ ] Networks Pagination
+3.6 Mapping
 
 ---
 
-## Mapping
+## 4 - Searching and Filtering
 
-[ ] OpenStreetMap Display
+4.1 Simple Search
 
-[ ] OpenStreetMap External Link
+4.2 Hierarchical Search
 
 ---
 
-## Documentation
+## 5 - Markup and Design
 
-[ ] Dataset Description
+5.1 Valid HTML
 
-[ ] ERD Diagram
+5.2 ERB Conditional
 
-[ ] GitHub Repository
+5.3 Bootstrap Grid
 
+---
+
+## 6 - Source Control
+
+6.1 Git and GitHub
+
+6.2 20+ Git Commits
+
+---
+
+# Demo Flow
+
+1. Home Page
+2. About Page
+3. Stations Listing
+4. Station Details Page
+5. Network Details Page
+6. Charger Type Details Page
+7. Amenity Details Page
+8. Search Demonstration
+9. Province Filtering
+10. Network Filtering
+11. Pagination Demonstration
+12. Map Demonstration
+13. Association Navigation
+14. ERD Review
+15. GitHub Repository Review
+16. Deployment Review
+
+---
+
+# Live Application
+
+https://ev-charger-explorer.onrender.com
+
+# GitHub Repository
+
+https://github.com/shakovych/-ev_charger_explorer
