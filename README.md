@@ -70,7 +70,7 @@ Ruby on Rails
 
 SQLite
 
-Bootstrap 5
+Bootstrap 4
 
 Kaminari
 
